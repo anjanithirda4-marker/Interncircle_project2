@@ -1,0 +1,44 @@
+
+1) Play the game  2) Count words in a file  3) Quit
+Choose an option: 1
+
+I picked a number. You have 10 attempts.
+Your guess (1-100): 50
+Too high. Attempts left: 9
+Your guess (1-100): 25
+Too low. Attempts left: 8
+Your guess (1-100): 37
+Too low. Attempts left: 7
+Your guess (1-100): 43
+Too high. Attempts left: 6
+Your guess (1-100): 40
+Too low. Attempts left: 5
+Your guess (1-100): 41
+Too low. Attempts left: 4
+Your guess (1-100): 42
+Correct! Attempts: 7. Score: 40
+Best score: 40
+Play again? (y/n): n
+
+1) Play the game  2) Count words in a file  3) Quit
+Choose an option: 2
+File path (press Enter for sample.txt): 
+
+Total words : 164
+Unique words: 90
+
+Word     Count
+the         30
+a            6
+and          5
+keeper       5
+stairs       4
+climbed      3
+still        3
+child        3
+boat         3
+at           2
+
+1) Play the game  2) Count words in a file  3) Quit
+Choose an option: 3
+Goodbye!
